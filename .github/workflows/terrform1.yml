@@ -1,4 +1,4 @@
-name: w-13
+name: w-ft1
 
 on: workflow_dispatch
 
@@ -19,7 +19,7 @@ jobs:
       - name: checkout
         run: |
           git --version
-          git clone https://SushantServices:${{ secrets.GITHUB_TOKEN }}@github.com/SushantServices/MY8AMCICD.git
+          git clone https://SushantServices:${{ secrets.GITHUB_TOKEN }}@github.com/SushantServices/MYAWSINFRA.git
           ls -l
       - name: Terraform setup
         run: |
