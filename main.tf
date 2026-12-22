@@ -10,7 +10,7 @@ terraform {
 }
 
 provider "aws" {
-  region = var.aws_region
+  region = "ap-southeast-1"
 }
 
 data "aws_ssm_parameter" "amazon_linux" {
@@ -20,9 +20,7 @@ data "aws_ssm_parameter" "amazon_linux" {
 resource "aws_instance" "myec2" {
   ami                         = data.aws_ssm_parameter.amazon_linux.value
   instance_type               = "t3.micro"
-  subnet_id                   = var.subnet_id
   associate_public_ip_address = false
-
   tags = {
     Name = "Terraform-GitHub-Actions-EC2"
   }
