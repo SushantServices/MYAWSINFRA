@@ -29,7 +29,6 @@ jobs:
           terraform --version
       - name: create infra
         run: |
-          echo $AWS_ACCESS_KEY_ID
           cd MYAWSINFRA
           pwd
           ls -l
